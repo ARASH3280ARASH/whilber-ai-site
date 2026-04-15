@@ -1,6 +1,8 @@
 # Whilber-AI
 
-Persian (RTL) corporate site for AI / ML / data: Next.js 15, services and solutions catalogs, blog, projects, contact API (Zod, rate limits, optional SMTP), and an admin area (JWT) with SQLite for leads and analytics.
+Persian (**RTL**) marketing and product site for an **AI / ML / data** consultancy: large structured **services** and **solutions** catalogs, **case studies**, **blog**, lead capture, and an **admin** console. The public copy is tuned for organizations adopting **LLMs**, **classical ML**, **computer vision**, **speech**, **data platforms**, and **MLOps**—from discovery to measurable production outcomes.
+
+Stack: **Next.js 15** (App Router), **React 19**, **TypeScript**, **Tailwind CSS 4**, **Prisma** + SQLite (leads / analytics), **Zod** APIs, **JWT** admin auth, SEO (JSON-LD, sitemap, RSS), optional **SMTP** for contact mail.
 
 ## Quick start
 
@@ -29,9 +31,15 @@ Do not commit `.env` or production database files. Copy `.env.example` to `.env`
 
 See [GITHUB_PUBLISH.md](GITHUB_PUBLISH.md).
 
-## What is in the tree
+## Machine learning and AI surface area
 
-Marketing pages (home, about, contact, services, solutions, blog, projects, search), JSON-LD and RSS, IndexNow hooks, deployment scripts under `scripts/`, and Prisma schema plus seed.
+- **Home and positioning** — Farsi hero and metadata centered on *هوش مصنوعی، یادگیری ماشین، علوم داده* (see `src/app/(marketing)/page.tsx`).
+- **Services catalog** — Dozens of dedicated service routes under `src/app/(marketing)/services/` with long-form content in `src/content/services/` (topics include LLM applications, retrieval, fine-tuning, vision, speech, forecasting, recommender systems, feature stores, experiment tracking, deployment, monitoring, governance, and more).
+- **Industry solutions** — Vertical solution pages under `src/app/(marketing)/solutions/` fed from `src/content/solutions.ts`.
+- **Evidence** — Project case studies (`src/app/(marketing)/projects/`, `src/content/projects.ts`) and blog (`src/app/(marketing)/blog/`, Prisma-backed posts in admin).
+- **Ops** — Deployment and IIS/Plesk notes for running the same stack in production (`DEPLOYMENT.md`, `docs/`).
+
+This repository is the **website and content system**, not a training codebase: it showcases ML/AI offerings, captures leads, and supports editorial workflows.
 
 ## Scripts
 

@@ -16,5 +16,6 @@ $createUrl = "https://github.com/new?name=whilber-ai-site&visibility=public"
 Write-Host "If the repo is not created yet, use this link (then return here):"
 Write-Host $createUrl
 Write-Host ""
+& "$PSScriptRoot\Ensure-GitHubRepo.ps1"
 Write-Host "Pushing branch main to origin..."
 git push -u origin main

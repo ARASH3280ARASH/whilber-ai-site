@@ -4,7 +4,18 @@ Target account: [ARASH3280ARASH](https://github.com/ARASH3280ARASH). Repository 
 
 ## 1. Create the empty repository (one-time)
 
-Open [Create new repository](https://github.com/new?name=whilber-ai-site&visibility=public) (name `whilber-ai-site`, public or private as you prefer). **Do not** add a README, `.gitignore`, or license (this export already has them).
+**Option A — browser:** open [Create new repository](https://github.com/new?name=whilber-ai-site&visibility=public) (name `whilber-ai-site`, public or private as you prefer). **Do not** add a README, `.gitignore`, or license (this export already has them).
+
+**Option B — API (automated):** set a classic PAT with `repo` scope (or a fine-grained token with repository creation rights) only for your shell session, then from the repo root run:
+
+```powershell
+# Session only — do not commit tokens.
+$env:GH_TOKEN = Read-Host -Prompt "GitHub PAT (repo scope)" -MaskInput
+.\scripts\Ensure-GitHubRepo.ps1
+Remove-Item Env:GH_TOKEN
+```
+
+That calls `POST /user/repos` as the token owner. The GitHub user must match `ARASH3280ARASH`, or change the `$Owner` parameter inside `scripts/Ensure-GitHubRepo.ps1` / the `git remote` URL to your account.
 
 ## 2. Authenticate
 

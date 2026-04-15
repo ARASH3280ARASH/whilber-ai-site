@@ -2,6 +2,19 @@
   "name": "whilber-ai-site",
   "version": "1.0.0",
   "private": true,
+  "description": "Whilber-AI Persian (RTL) corporate site: AI/ML services catalog, LLM & MLOps positioning, blog, case studies, contact + admin (Next.js 15, Prisma).",
+  "keywords": [
+    "ai",
+    "machine-learning",
+    "mlops",
+    "llm",
+    "nextjs",
+    "persian",
+    "rtl",
+    "whilber",
+    "data-engineering",
+    "typescript"
+  ],
   "scripts": {
     "dev": "next dev",
     "build": "prisma generate && next build",
